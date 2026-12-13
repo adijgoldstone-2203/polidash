@@ -3,6 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Anti-flickering script -->
+    <script>
+    var  timeout = 2000; // Timeout value to remove the flicker (in milliseconds)
+    !function(h,i,d,e){var  t,n=h.createElement("style");n.id=e,n.innerHTML='body{position:relative;overflow:hidden}body::after{position:absolute;top:0;bottom:0;left:0;right:0;content:"";background:#fff;z-index:2147483647}',h.head.appendChild(n),t=d,i.rmfk=function(){var  t=h.getElementById(e);t&&t.parentNode.removeChild(t)},setTimeout(i.rmfk,t)}(document,window,timeout,"abhide");
+    </script>
+
+    <!-- Mida A/B Testing Script (Place in <HEAD> for speed & no flicker) -->
+    <link rel="preconnect" href="https://api-us.mida.so" crossorigin>
+    <script type="text/javascript" async src="https://cdn.mida.so/js/optimize.js?key=7wO5X3n9dwQOvRayzo8AED"></script>
     <meta name="robots" content="noindex, nofollow, noarchive" />
     <meta name="googlebot" content="noindex, nofollow, noarchive" />
     <title>PoliDash</title>
