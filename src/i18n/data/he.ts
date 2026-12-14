@@ -98,7 +98,8 @@ export const heData = {
     "i24 news": "i24 news",
     "i24 News": "i24 news",
     "וואלה": "וואלה",
-    "מכונת האמת": "מכונת האמת"
+    "מכונת האמת": "מכונת האמת",
+    "עמית סגל": "עמית סגל (קנטאר)"
   },
   politicians: {
     "benjamin-netanyahu": {
