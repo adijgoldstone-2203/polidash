@@ -98,7 +98,8 @@ export const enData = {
     "i24 News": "i24 News",
     "וואלה": "Walla",
     "מכונת האמת": "Truth Machine",
-    "עמית סגל": "Amit Segal (Kantar)"
+    "עמית סגל": "Amit Segal (Kantar)",
+    "מכון DRI": "DRI Institute"
   },
   "politicians": {
     "benjamin-netanyahu": {

@@ -10,6 +10,28 @@ export interface Poll {
 
 export const POLL_DATA: Poll[] = [
   {
+    id: "787",
+    source: "מכון DRI (Dec 9, 2026)",
+    date: "Dec 9, 2026",
+    dateISO: "2026-12-09",
+    sampleSize: 710,
+    link: "https://www.jdn.co.il/news/2635414/",
+    data: {
+      "Likud": 32,
+      "Joint List": 13,
+      "Yashar!": 11,
+      "Shas": 10,
+      "Together (Bennett-Lapid)": 10,
+      "Democrats": 10,
+      "Religious Zionist": 9,
+      "Ra'am": 7,
+      "Otzma Yehudit": 6,
+      "United Torah Judaism": 6,
+      "Yesh Atid": 4,
+      "Yisrael Beiteinu": 2,
+    }
+  },
+  {
     id: "786",
     source: "עמית סגל (Dec 8, 2026)",
     date: "Dec 8, 2026",
